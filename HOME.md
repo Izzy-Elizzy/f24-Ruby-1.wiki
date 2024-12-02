@@ -8,16 +8,12 @@ Welcome to the VocalShield Wiki! This user manual provides comprehensive documen
  
 ## **Table of Contents**
  
-1. [Introduction](#introduction)
-2. [Getting Started](getting-started)
+1. [Getting Started](getting-started)
+2. [How to Use VocalShield](how-to-use) 
 3. [Key Features](key-features)
    - [Noise Shaping Audio Effect](noise-shaping-audio-effect)
    - [Time Stretching Effect](time-stretching-effect)
    - [Pitch Shifting Effect](pitch-shifting-effect)
-4. [Workflow and Pipeline](workflow-and-pipeline)
-5. [User Interactions](user-interactions)
-6. [Privacy and Data Protection](privacy-and-data-protection)
-7. [Frequently Asked Questions (FAQ)](faq)
-8. [Troubleshooting and Support](troubleshooting-and-support)
-9. [Glossary and Definitions](glossary-and-definitions)
-10. [References](references)
+4. [Frequently Asked Questions (FAQ)](faq)
+5. [Troubleshooting and Support](troubleshooting-and-support)
+6. [Glossary and Definitions](glossary-and-definitions)
